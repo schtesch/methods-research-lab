@@ -20,9 +20,8 @@ projects:
     logo: "assets/projects/type-me.svg"
     logo-alt: "TYPE-ME logo: a magnifying glass containing smaller magnifying glasses"
     description: >-
-      Methods research takes many forms and uses inconsistent terminology.
-      TYPE-ME provides a shared classification to help researchers describe
-      their work.
+      A typology of methods research studies. Use it to classify studies
+      and describe your work with a shared set of terms.
     links:
       - group: "Visit"
         order: 1
@@ -46,8 +45,8 @@ projects:
     logo: ""
     logo-alt: ""
     description: >-
-      How should researchers develop methods guidance? STREAM examines current
-      practice and develops strategies to guide this work.
+      We study current approaches to methods guidance and develop strategies
+      to make it more useful and trustworthy.
     links:
       - group: "Visit"
         order: 1
@@ -75,8 +74,8 @@ projects:
     logo: "assets/projects/lights.png"
     logo-alt: "LIGHTS logo"
     description: >-
-      Finding guidance on research methods can be difficult. LIGHTS brings
-      guidance together in a searchable library.
+      The Library of Guidance for Health Scientists. Search for methods
+      guidance or use the collection as a data source for research.
     links:
       - group: "Visit"
         order: 1
@@ -152,6 +151,15 @@ projects:
           - text: "OSF, how people have used ICEMAN"
             url: "https://osf.io/zv3jh/overview"
 
+  - id: melba
+    name: "MELBA"
+    order: 5
+    status: current
+    description: >-
+      We are developing guidance for conducting and reporting literature-based
+      methods research, including meta-epidemiological studies and scoping
+      reviews of methods research.
+
   - id: registry
     name: "A prospective registry for methods research"
     order: 1
@@ -160,15 +168,6 @@ projects:
       Could a registry help researchers find ongoing methods studies and
       track changes to study plans? We are exploring what it should record
       and how to make it useful.
-
-  - id: review-guidance
-    name: "Guidance for methods reviews and meta-epidemiological studies"
-    order: 2
-    status: planning
-    description: >-
-      How should researchers review the methods used in published studies,
-      or examine how study characteristics relate to results? We want to
-      develop guidance for conducting and reporting this work.
 
   - id: methodological-evidence
     name: "What evidence supports a research method?"

@@ -28,37 +28,64 @@ date-format: "MMMM YYYY"
 # Methods Research Lab
 
 ::: {.lead}
-We study how researchers develop, evaluate and use research methods.
+We study research methods and build tools for health researchers.
 :::
 
-Research methods shape what we can learn from a study. We investigate how
-researchers choose and use methods, and build tools to support their decisions.
+We are an international group led by Stefan Schandelmaier at the University
+of Basel. Our work connects research on methods with practical guidance and
+tools that researchers can use in their own studies.
 
-Stefan Schandelmaier leads the Methods Research Lab at the University of Basel,
-working with collaborators internationally.
-
-The Swiss National Science Foundation supports Stefan Schandelmaier’s STREAM
-project through an [Ambizione grant](https://data.snf.ch/grants/grant/223702){target="_blank" rel="noopener noreferrer"}
-(2025–2029).
+[Explore our projects](#projects), [meet the group](#about) or
+[get in touch](#contact).
 
 ## What we are working on {#projects}
 
-Our projects address different parts of a shared question: what helps researchers
-make sound decisions about methods? [TYPE-ME](#project-type-me) classifies methods
-research. [STREAM](#project-stream) studies how to develop methods guidance.
-[LIGHTS](#project-lights) helps researchers find methods guidance.
-[ICEMAN](#project-iceman) helps them assess claims about differences in treatment
-effects.
+How can we improve the methods used in health research? Three of our projects
+address this broad question together: [TYPE-ME](#project-type-me) provides a
+shared language for methods research, [STREAM](#project-stream) studies how
+methods guidance is developed, and [LIGHTS](#project-lights) makes that
+guidance easier to find and study.
+
+We also develop guidance and tools for specific research tasks.
+[ICEMAN](#project-iceman) helps researchers assess the credibility of subgroup
+effects. Our new initiative, [MELBA](#project-melba), focuses on guidance for
+methods research that uses literature-based approaches.
 
 {{< lab-projects current >}}
 
+## Questions we are exploring {#considering}
+
+We are shaping the following ideas into future projects. If one connects with
+your work, [get in touch](#contact) to discuss it with us.
+
+{{< lab-projects planning >}}
+
 ## Talks and posters {#talks}
 
-**Coming up: ISCB–GMDS, Freiburg**
+### Upcoming
 
-We will present at the [joint ISCB–GMDS conference](https://iscbgmds2026.info/){target="_blank" rel="noopener noreferrer"},
-which runs from 27 September to 1 October 2026. If you are attending, come and
-say hello.
+**3 December 2026 · STEAM network, online**
+
+Stefan Schandelmaier will present our new MELBA initiative at the online
+meeting of the Swiss clinical Trials Empirical Assessment & Methods (STEAM)
+network.
+
+### Recent presentations
+
+**13–16 October 2026 · Evidence-Based Research Network conference**
+
+Malena Chiaborelli presented at the
+[sixth conference of the Evidence-Based Research Network](https://ebrnetwork.org/6th-ebr-conference/){target="_blank" rel="noopener noreferrer"}.
+
+**29 September – 2 October 2026 · EbM Network, Göttingen**
+
+Julian Hirt presented TYPE-ME at the annual conference of the German-speaking
+Network for Evidence-based Medicine.
+
+**27 September – 1 October 2026 · ISCB–GMDS, Freiburg**
+
+We presented TYPE-ME and STREAM at the
+[joint ISCB–GMDS conference](https://iscbgmds2026.info/){target="_blank" rel="noopener noreferrer"}.
 
 <!-- Add the confirmed presentation title, presenter and session date when available. -->
 
@@ -80,30 +107,17 @@ or [view the slides (PDF)](https://crsuzh.pages.uzh.ch/msmr/slides/5-Chiaborelli
 ## About the group {#about}
 
 We bring together researchers from several institutions. Most of us also run
-trials, write reviews or sit on guideline panels. That experience shapes the
-questions we ask and the tools we develop.
+trials, write systematic reviews, sit on guideline panels or do methods
+research. That experience shapes the questions we ask and the tools we develop.
+
+STREAM receives support from the Swiss National Science Foundation through an
+[Ambizione grant](https://data.snf.ch/grants/grant/223702){target="_blank" rel="noopener noreferrer"}.
 
 ### Core group
 
 {{< lab-members >}}
 
-You can find each project's collaborators in the cards above.
-
-## Contact {#contact}
-
-Have a methods question, an idea for a study, or feedback on one of our tools?
-We'd like to hear from you. You do not need a fully developed proposal to start
-a conversation.
-
-Email Stefan at
-[s.schandelmaier@gmail.com](mailto:s.schandelmaier@gmail.com).
-
-## Questions we are exploring {#considering}
-
-We are shaping the following ideas into future projects. If one connects with
-your work, [get in touch](#contact) to discuss it with us.
-
-{{< lab-projects planning >}}
+See the [project cards](#projects) for collaborators on individual projects.
 
 ## Related initiatives {#related}
 
@@ -113,6 +127,13 @@ methods.
 
 {{< lab-related >}}
 
+## Contact {#contact}
+
+Have a methods question, an idea for a study, or feedback on one of our tools?
+Email Stefan at [s.schandelmaier@gmail.com](mailto:s.schandelmaier@gmail.com).
+Early ideas are welcome; you do not need a fully developed proposal to start
+a conversation.
+
 ```{=html}
 </main>
 ```
@@ -120,6 +141,5 @@ methods.
 ::: {.site-footer role="contentinfo"}
 © Stefan Schandelmaier · Methods Research Lab ·
 [s.schandelmaier@gmail.com](mailto:s.schandelmaier@gmail.com) ·
-Last updated {{< meta date-modified >}} ·
-STREAM receives funding through an [SNSF Ambizione grant](https://data.snf.ch/grants/grant/223702){target="_blank" rel="noopener noreferrer"}.
+Last updated {{< meta date-modified >}}.
 :::
