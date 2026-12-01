@@ -120,6 +120,11 @@ No photos, and no job titles beyond the lead.
 
 ### Related initiatives — `data/related.yml`
 
+**Hidden for now.** The page no longer calls `{{< lab-related >}}` or
+`{{< lab-projects planning >}}`, so neither this list nor the planned topics in
+`projects.yml` appear. Both shortcodes still work: put them back in `index.qmd`
+under their own headings to show the sections again.
+
 `name`, `order`, `url`, `description`. They all render inside one small tinted
 card with no logos, opening on click, so nothing external can be mistaken for a
 Lab project. The section introduction identifies them as independently led;

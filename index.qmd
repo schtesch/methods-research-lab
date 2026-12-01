@@ -53,12 +53,9 @@ methods research that uses literature-based approaches.
 
 {{< lab-projects current >}}
 
-## Questions we are exploring {#considering}
-
-We are shaping the following ideas into future projects. If one connects with
-your work, [get in touch](#contact) to discuss it with us.
-
-{{< lab-projects planning >}}
+<!-- Hidden for now: "Questions we are exploring" ({{</* lab-projects planning */>}}) and
+     "Related initiatives" ({{</* lab-related */>}}). Their data stays in data/projects.yml
+     (status: planning) and data/related.yml. -->
 
 ## Talks and posters {#talks}
 
@@ -118,14 +115,6 @@ STREAM receives support from the Swiss National Science Foundation through an
 {{< lab-members >}}
 
 See the [project cards](#projects) for collaborators on individual projects.
-
-## Related initiatives {#related}
-
-These independently led initiatives help researchers report studies, choose
-outcomes and assess evidence. Their resources complement our work on research
-methods.
-
-{{< lab-related >}}
 
 ## Contact {#contact}
 

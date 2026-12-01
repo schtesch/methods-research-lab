@@ -194,6 +194,19 @@ people:
         #   university: ""
         #   order: 16
 
+    - project: melba
+      order: 5
+      people:
+        - name: "Malena Chiaborelli"
+          university: "University of Basel"
+          order: 1
+        - name: "Julian Hirt"
+          university: "University of Basel and Eastern Switzerland University of Applied Sciences"
+          order: 2
+        - name: "Livia Puljak"
+          university: "Catholic University of Croatia"
+          order: 3
+
     # The LIGHTS technical staff (Holger Keibel and Johannes Porzelt, Karakun AG)
     # are deliberately left out: they are a software vendor rather than research
     # collaborators. Add them to the LIGHTS group if you would rather credit them.
