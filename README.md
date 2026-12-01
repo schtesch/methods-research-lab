@@ -21,7 +21,9 @@ code.
 | `assets/` | Site mark, favicon, social card, project logos |
 | `_quarto.yml` | Site config, SEO and social metadata |
 | `partials/title-block.html` | Empty on purpose — suppresses Quarto's title block |
-| `CNAME` | Custom domain for GitHub Pages |
+| `CNAME` | Records the site's hostname (see *Publishing*) |
+| `.github/workflows/site.yml` | Builds the site; publishes it from `main` |
+| `.github/workflows/external-links.yml` | Weekly check of every link |
 | `docs/` | Build output. Not committed; GitHub Actions builds it. |
 
 ## Preview and render
@@ -33,31 +35,44 @@ quarto render      # one-shot build into docs/
 
 That is the whole build. There is nothing to install beyond Quarto itself.
 
-## Deployment
+## Publishing
 
-Pushing to `main` triggers `.github/workflows/deploy.yml`, which renders the
-site and publishes it to GitHub Pages. `docs/` is deliberately **not** committed,
-so the published site can never drift from the sources.
+GitHub builds and publishes the site. Every push to `main` runs
+`.github/workflows/site.yml`, which renders the site into `docs/` and hands it
+to GitHub Pages. If a build fails, the previous version stays online. Do not
+commit `docs/` or run `quarto publish gh-pages`.
 
-One-time setup in the GitHub repository:
+Pull requests get the same build as a check, without publishing anything.
+Merging into `main` publishes. To publish again without a change, open the
+**Actions** tab, choose **Build and publish site** and click **Run workflow**.
 
-1. **Settings → Pages → Build and deployment → Source: GitHub Actions.**
-2. **Settings → Pages → Custom domain:** `lab.methods-research.org`, then tick
-   *Enforce HTTPS* once the certificate is issued.
+In **Settings → Pages**:
+
+| Setting | Value |
+| --- | --- |
+| Source | **GitHub Actions** |
+| Custom domain | `lab.methods-research.org` |
+| Enforce HTTPS | ticked |
+
+GitHub keeps the custom domain in these settings. The `CNAME` file only
+records the hostname.
 
 ### DNS
 
-At the DNS provider for `methods-research.org`, add one record:
-
-| Type | Name | Value | TTL |
-| --- | --- | --- | --- |
-| `CNAME` | `lab` | `<github-username>.github.io.` | 3600 |
-
-The `CNAME` file in this repository holds the same hostname and is copied into
-the build, so GitHub Pages keeps the custom domain across deployments.
+Cloudflare holds one DNS record for the site: `CNAME` `lab` →
+`schtesch.github.io`, set to **DNS only** (grey cloud) so that GitHub can issue
+and renew the HTTPS certificate.
 
 If the Lab ever moves to an institutional site, point this DNS record at the new
 host. The address stays ours either way.
+
+## Link check
+
+`.github/workflows/external-links.yml` builds the site and checks every link
+on it each Monday. To check after changing links, open the **Actions** tab,
+choose **External links** and click **Run workflow**. GitHub pauses scheduled
+checks after 60 days without a push; the same page then offers
+**Enable workflow**.
 
 ## Editing the site
 

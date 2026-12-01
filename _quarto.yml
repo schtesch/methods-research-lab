@@ -4,7 +4,6 @@ project:
   resources:
     - CNAME
     - robots.txt
-    - .nojekyll
 
 # The three data files are merged into document metadata here. The shortcodes
 # in _extensions/mrlab/lab read them from there, so no page holds site data.
