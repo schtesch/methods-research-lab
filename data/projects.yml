@@ -155,6 +155,9 @@ projects:
     name: "MELBA"
     order: 5
     status: current
+    # Unaltered copy of Melba/brand/melba_icon_light.svg.
+    logo: "assets/projects/melba.svg"
+    logo-alt: "MELBA logo"
     description: >-
       We are developing guidance for literature-based methods research, such
       as meta-epidemiological studies and scoping reviews.

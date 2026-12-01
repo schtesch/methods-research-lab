@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512" role="img" aria-label="MELBA — light square M icon">
+<title>MELBA — light square M icon</title><desc>Vector logo with outlined lettering; no font installation needed.</desc>
+<rect x="2" y="2" width="508" height="508" rx="105" fill="#FFFFFF" stroke="#E5E5E9" stroke-width="4"/><defs><linearGradient id="iconGrad" x1="104" y1="0" x2="406" y2="0" gradientUnits="userSpaceOnUse">
+  <stop offset="0%" stop-color="#CA8050"/><stop offset="35%" stop-color="#E5A06C"/><stop offset="65%" stop-color="#E9695A"/><stop offset="100%" stop-color="#D44962"/>
+</linearGradient></defs><path fill="url(#iconGrad)" d="M89.00,399.49 L167.58,399.49 L167.58,288.54 C167.58,270.05 166.04,233.26 165.06,197.82 C174.30,232.89 183.98,269.07 189.96,288.54 L223.86,399.49 L288.57,399.49 L321.86,288.54 C327.84,268.33 337.88,230.36 346.88,194.37 C346.14,230.73 344.42,269.25 344.42,288.54 L344.42,399.49 L423.00,399.49 L423.00,112.51 L303.00,112.51 L277.54,202.25 C271.99,221.73 263.49,255.01 256.22,284.48 C248.88,255.01 240.19,221.73 234.64,202.25 L208.82,112.51 L89.00,112.51 L89.00,399.49 Z"/></svg>
