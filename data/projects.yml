@@ -156,9 +156,8 @@ projects:
     order: 5
     status: current
     description: >-
-      We are developing guidance for conducting and reporting literature-based
-      methods research, including meta-epidemiological studies and scoping
-      reviews of methods research.
+      We are developing guidance for literature-based methods research, such
+      as meta-epidemiological studies and scoping reviews.
 
   - id: registry
     name: "A prospective registry for methods research"

@@ -206,14 +206,49 @@ p {
 
 /* ---------- project cards ---------- */
 
-/* Cards fill the width available. `align-items: start` keeps each card its own
-   height, so expanding one does not stretch the rest of its row. */
+/* `align-items: start` keeps each card its own height, so expanding one does
+   not stretch the rest of its row.
+
+   A card left alone on the last row looks like an afterthought, so cards on a
+   short last row widen to fill it. The rules count from the end of the list,
+   so they keep working as projects are added or removed. */
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   align-items: start;
   gap: 1rem;
   margin: 0 0 0.5rem;
+}
+
+/* Two per row; an odd last card takes the whole row. */
+@media (min-width: 40rem) and (max-width: 61.99rem) {
+  .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .project-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Three per row on six tracks, so a last row of two can split it in half. */
+@media (min-width: 62rem) {
+  .project-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .project-card {
+    grid-column: span 2;
+  }
+
+  .project-card:nth-last-child(2):nth-child(3n + 1),
+  .project-card:last-child:nth-child(3n + 2) {
+    grid-column: span 3;
+  }
+
+  .project-card:last-child:nth-child(3n + 1) {
+    grid-column: 1 / -1;
+  }
 }
 
 .project-card {
@@ -509,7 +544,7 @@ p {
   border-bottom-color: currentColor;
 }
 
-/* Four members, four cards above: matching the columns keeps the page tidy. */
+/* Four members fit on one row. */
 @media (min-width: 62rem) {
   .member-list {
     grid-template-columns: repeat(4, minmax(0, 1fr));
